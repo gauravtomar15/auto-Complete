@@ -1,0 +1,16 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.result-container {
+  margin: 10px;
+  max-height: 300px;
+  max-width: 500px;
+  border: 2px solid black;
+  overflow: hidden;
+  overflow: scroll;
+  text-align: left;
+}
+.results {
+  display: block;
+}
